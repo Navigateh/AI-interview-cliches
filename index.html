@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 实习面试手册 · 算法与基础设施</title>
+<link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+<header><div class="wrap top"><a href="#learn" class="brand"><b>AI</b> 实习面试手册</a><nav id="nav"></nav><a href="./题库.md" class="export" download>下载 Markdown ↓</a></div></header>
+<div class="wrap layout">
+<aside><div class="over">学习进度</div><div id="count"></div><progress id="progress"></progress><div class="over">按专题浏览</div><div id="topics"></div></aside>
+<main>
+<div id="hero"></div>
+<section id="tools">
+<input id="search" type="search" placeholder="搜索题目、答案、公司或题号，例如 LoRA" aria-label="搜索题库">
+<div class="row"><select id="category" aria-label="专题"></select><select id="source" aria-label="面经来源"></select><select id="status" aria-label="学习状态"><option value="">全部状态</option><option value="new">未练习</option><option value="ok">已掌握</option><option value="retry">待复习</option><option value="fav">已收藏</option></select>
+<label><input type="checkbox" id="priority"> 重点题</label><button id="clear">清除筛选</button></div>
+<div class="row"><label><input type="checkbox" id="fresh"> 本轮新增</label>
+<label><input type="checkbox" id="linked"> 来自面经</label>
+<label><input type="checkbox" id="practice"> 手撕题</label>
+<label><input type="checkbox" id="sample"> 有示例代码</label></div>
+</section>
+<div id="meta"></div><div id="cards"></div><div id="pager"></div>
+<footer>进度与收藏保存在当前浏览器。<span id="notice"></span>题目按考点改写，重点标记为复习建议，不代表出现频率。</footer>
+</main></div>
+<script src="./data/sources.js"></script>
+<script src="./data/training.js"></script>
+<script src="./data/core.js"></script>
+<script src="./data/algorithms.js"></script>
+<script src="./data/infra.js"></script>
+<script src="./data/coding.js"></script>
+<script src="./data/multimodal.js"></script>
+<script src="./data/field.js"></script>
+<script src="./data/practice.js"></script>
+<script src="./data/cuda.js"></script>
+<script src="./data/examples.js"></script>
+<script src="./assets/app.js"></script>
+</body></html>
